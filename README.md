@@ -10,15 +10,15 @@
     ·
     <strong>Haoying Zeng</strong>
     ·
-    <strong>Haopeng Zhang</strong>
-    ·
     <strong>Yunchao Wei</strong>
     ·
-    <strong>Gemine Vivone</strong>
+    <strong>Haopeng Zhang</strong>
     ·
     <strong>Zhiguo Jiang</strong>
     ·
     <strong>Yao Zhao</strong>
+    ·
+    <strong>Gemine Vivone</strong>
   </p>
   <p align="center">
     <a href='./'><img src='https://img.shields.io/badge/Survey-Project-blue?style=flat' alt='Project'></a>
@@ -39,7 +39,7 @@
 ```bibtex
 @article{zhang2026wssssurvey,
   title   = {A Unified Survey of Weakly Supervised Semantic Segmentation: Supervision Forms, Methods, and Applications},
-  author  = {Zhang, Yifan and Zeng, Haoying and Zhang, Haopeng and Wei, Yunchao and Vivone, Gemine and Jiang, Zhiguo and Zhao, Yao},
+  author  = {Zhang, Yifan and Zeng, Haoying and Wei, Yunchao and Zhang, Haopeng and Jiang, Zhiguo and Zhao, Yao and Vivone, Gemine},
   year    = {2026}
 }
 ```
@@ -319,7 +319,6 @@
 | Year | Venue | Name | Paper Title / Link | Code |
 | ---- | ----- | ---- | ------------------ | ---- |
 | 2021 | JSTARS | N/A | [**On the Effectiveness of Weakly Supervised Semantic Segmentation for Building Extraction From High-Resolution Remote Sensing Imagery**](https://doi.org/10.1109/JSTARS.2021.3063788) | N/A |
-| 2021 | ICCV | N/A | [**Weakly Supervised Segmentation of Small Buildings With Point Labels**](https://ieeexplore.ieee.org/document/9709909) | N/A |
 | 2022 | JSTARS | N/A | [**Improved Pseudomasks Generation for Weakly Supervised Building Extraction From High-Resolution Remote Sensing Imagery**](https://doi.org/10.1109/JSTARS.2022.3144176) | N/A |
 | 2022 | TIP | DBFNet | [**Deep Bilateral Filtering Network for Point-Supervised Semantic Segmentation in Remote Sensing Images**](https://doi.org/10.1109/TIP.2022.3222904) | [Code](https://github.com/Luffy03/DBFNet) |
 | 2022 | TGRS | SCRoad | [**Scribble-Based Weakly Supervised Deep Learning for Road Surface Extraction From Remote Sensing Images**](https://doi.org/10.1109/TGRS.2021.3061213) | N/A |
